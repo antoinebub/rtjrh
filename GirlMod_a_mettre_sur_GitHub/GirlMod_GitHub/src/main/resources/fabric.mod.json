@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "girlmod",
+  "version": "1.0.0",
+  "name": "Girl Mod",
+  "description": "Plus de 900 vêtements stylés avec effets, bonus d'ensemble, effets personnalisés et garde-robe.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.girlmod.GirlMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
